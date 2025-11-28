@@ -1,0 +1,1 @@
+<?php /**PATH C:\xampp\htdocs\tienda-remates\resources\views/components/application-logo.blade.php ENDPATH**/ ?>
