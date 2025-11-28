@@ -7,7 +7,7 @@ class TipoProductoSeeder extends Seeder
 {
     public function run()
     {
-        DB::table('tipo_productos')->insert([
+        DB::table('tipo_productos')->insertOrIgnore([
             ['nombre' => 'Electrónica', 'descripcion' => 'Teléfonos, accesorios, audio y más.', 'created_at' => now(), 'updated_at' => now()],
             ['nombre' => 'Ropa', 'descripcion' => 'Camisetas, pantalones y accesorios.', 'created_at' => now(), 'updated_at' => now()],
             ['nombre' => 'Hogar', 'descripcion' => 'Muebles, decoración y utilidades para el hogar.', 'created_at' => now(), 'updated_at' => now()],
