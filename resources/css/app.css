@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === Dark Mode Global === */
+:root {
+    --bg: #0f1115;
+    --card: #16181d;
+    --muted: #9aa0aa;
+}
+
+body {
+    @apply bg-gradient-to-b from-slate-950 to-slate-900 text-gray-100;
+}
+
+main {
+    @apply min-h-screen;
+}
+
+/* === NAVBAR TAILWIND === */
+nav.navbar-tailwind {
+    @apply sticky top-0 z-50 bg-slate-950 border-b border-yellow-500 border-opacity-20 backdrop-blur-xl shadow-2xl;
+}
+
+.navbar-tailwind .brand-icon {
+    @apply w-10 h-10 rounded-lg bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center text-lg shadow-lg shadow-yellow-500/50;
+}
+
+.navbar-tailwind .brand-text {
+    @apply ml-3 flex flex-col;
+}
+
+.navbar-tailwind .brand-text strong {
+    @apply text-white text-lg font-bold tracking-wide;
+}
+
+.navbar-tailwind .brand-text span {
+    @apply text-gray-400 text-xs leading-none;
+}
+
+.navbar-tailwind .nav-link {
+    @apply text-gray-300 hover:text-yellow-400 transition-colors duration-200 px-4 py-2 rounded-lg hover:bg-yellow-500 hover:bg-opacity-10;
+}
+
+.navbar-tailwind .nav-link.active {
+    @apply text-yellow-400 font-bold shadow-lg shadow-yellow-500/30;
+}
+
+.navbar-tailwind .user-menu {
+    @apply bg-slate-900 border border-yellow-500 border-opacity-20 backdrop-blur-lg rounded-lg overflow-hidden;
+}
+
+.navbar-tailwind .user-menu a {
+    @apply block px-4 py-2 text-gray-300 hover:text-yellow-400 hover:bg-slate-800 transition-colors;
+}
+
+.navbar-tailwind .user-menu .logout-btn {
+    @apply text-red-400 hover:text-red-300 hover:bg-red-500 hover:bg-opacity-20;
+}
+
+/* Tarjetas */
+.card-dark {
+    @apply bg-slate-900 bg-opacity-50 border border-gray-700 rounded-lg p-6 shadow-xl hover:shadow-2xl transition-all hover:scale-105;
+}
+
+/* Botones */
+.btn-main {
+    @apply bg-gradient-to-r from-indigo-600 to-blue-600 text-white px-6 py-3 rounded-lg font-bold shadow-lg hover:shadow-xl hover:scale-105 transition-all;
+}
+
+/* Inputs y selects */
+input, select, textarea {
+    @apply bg-slate-800 border border-slate-700 text-gray-100 rounded-lg px-4 py-2 focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500 focus:bg-slate-800 transition-all !important;
+}
